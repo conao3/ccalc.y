@@ -1,9 +1,14 @@
-#+title: ccalc.y
 #+author: conao3
 
-[[https://github.com/conao3/ccalc.y][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/ccalc.y.png]]
-[[https://github.com/conao3/ccalc.y/blob/master/LICENSE][https://img.shields.io/github/license/conao3/ccalc.y.svg?style=flat-square]]
-[[https://github.com/conao3/ccalc.y/releases][https://img.shields.io/github/tag/conao3/ccalc.y.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="ccalc.y: Small calculator built by flex and bison" width="880"></p>
+
+#+html: <p align="center"><strong>Small calculator built by flex and bison</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/ccalc.y" alt="License"></a> <a href="https://github.com/conao3/ccalc.y/stargazers"><img src="https://img.shields.io/github/stars/conao3/ccalc.y?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#getting-started">Getting Started</a> | <a href="#usage">Usage</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
+
+#+html: <h1>ccalc.y</h1>
 
 * Overview
 
